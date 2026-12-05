@@ -22,6 +22,18 @@ I build open tools and practical learning spaces across **security**, **AI infra
 
 **Current source footprint:** **20,354,216 nonblank source lines** across 494 owned, nonfork public and private repositories (2026-11-09). This is a repository total; it can include collaborator code and is not a lifetime authored count. Common dependency and generated paths are excluded. No private repository names or code are published.
 
+### Featured course · New Generation Coding
+
+<a href="https://keyvanarasteh.github.io/new-generation-coding/">
+  <img src="./assets/new-generation-coding.png" alt="An interactive flowchart tracing the passing branch for a score of 60" width="640">
+</a>
+
+A free, open-source course for first-time programmers. Learners turn an everyday problem into a flowchart, predict outcomes, and verify their implementation with shared test cases.
+
+**105 micro-guides** · **14 micro-exams** · **English, Turkish, and Persian** · **Offline study**
+
+[Start learning](https://keyvanarasteh.github.io/new-generation-coding/) · [Try the flowchart](https://keyvanarasteh.github.io/new-generation-coding/learn/first-decision/) · [Source code](https://github.com/keyvanarasteh/new-generation-coding)
+
 ### GitHub activity · past year
 
 <img src="./assets/activity.svg" alt="Past-year GitHub contributions, active days, commit contributions, pull request contributions, and daily activity chart" width="100%">
